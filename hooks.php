@@ -26,7 +26,7 @@
  * @version 2.4.3
  */
 
-define('SS_ksf_FA_ProjectManagement', 134 << 8);
+if (!defined('SS_KSF_PM')) { define('SS_KSF_PM', 134 << 8); }
 define('KSF_PM_MODULE_NAME', 'ksf_FA_ProjectManagement');
 define('KSF_PM_CAPABILITIES', 'project_crud,task_crud,team,sales_order_link,revenue');
 
@@ -67,17 +67,17 @@ class hooks_ksf_FA_ProjectManagement extends hooks {
      * @return array [0] => $security_areas, [1] => $security_sections
      */
     function install_access() {
-        $security_sections[SS_ksf_FA_ProjectManagement] = _("Project Management");
-$security_areas['SA_PROJECTMANAGEMENT_VIEW'] = array(
-            SS_ksf_FA_ProjectManagement | 1, 
+        $security_sections[SS_KSF_PM] = _("Project Management");
+        $security_areas['SA_KSF_PM_VIEW'] = array(
+            SS_KSF_PM | 1,
             _("Project Management")
         );
-        $security_areas['SA_PROJECTMANAGEMENT_MANAGE'] = array(
-            SS_ksf_FA_ProjectManagement | 2, 
+        $security_areas['SA_KSF_PM_MANAGE'] = array(
+            SS_KSF_PM | 2,
             _("Manage ")
         );
-        $security_areas['SA_PROJECTMANAGEMENT_ADMIN'] = array(
-            SS_ksf_FA_ProjectManagement | 3, 
+        $security_areas['SA_KSF_PM_ADMIN'] = array(
+            SS_KSF_PM | 3,
             _("Administer ")
         );
         return array($security_areas, $security_sections);
@@ -394,7 +394,7 @@ class project_app extends application {
              ->addItem('reports',        _("Reports"),          MENU_REPORT)
              ->addItem('project_types',  _("Project Types"),    MENU_SETTINGS);
 
-        $menu->registerWithApp($this, 'SA_PROJECTMANAGEMENT_VIEW');
+        $menu->registerWithApp($this, 'SA_KSF_PM_VIEW');
 
         $this->add_extensions();
     }
