@@ -91,3 +91,8 @@ Determination is a generic query, not hard-coded:
    (`project_id`, `task_id`, `sales_order_id`) plus any module-supplied
    pairs so HRM training/org-team/pick-hybrid tracks reuse the same flow.
 9. No module reads another module's tables to satisfy (1), (2), or (6)–(8).
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-007-001-pm-closes-task-meeting.md`
+**Tests:** UAT-PM-007

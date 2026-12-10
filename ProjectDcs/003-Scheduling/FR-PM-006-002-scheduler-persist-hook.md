@@ -92,3 +92,8 @@ cites UT ids rather than minting its own.
 - **UT-PM-006-004-005** `estimated_hours` converted to duration days (8h/day).
 - **UT-PM-006-004-006** hook payload carries `project_id`, `duration`,
   `critical[]`, `ok`, `result` and `persisted`.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-006-001-schedule-a-project-with-cpm.md`
+**Tests:** UAT-PM-006, UT-PM-006

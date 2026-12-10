@@ -53,3 +53,8 @@ guard alone (defence-in-depth).
 2. Cross-project dependency is rejected as validation error.
 3. Self-loop rejected.
 4. Cycle detected during a CPM run produces a graceful engine result, never a hang.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-003-001-plan-a-schedule-with-milestones.md`
+**Tests:** UAT-PROJECT-003, UT-PROJECT-003-001-001

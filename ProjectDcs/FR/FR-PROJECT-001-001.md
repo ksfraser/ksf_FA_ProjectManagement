@@ -150,3 +150,8 @@ $data = [
 - BR-PROJECT-001 (Fixed Price Contracts)
 - FR-PROJECT-001-002 (Milestone Management)
 - FR-PROJECT-001-005 (Contract Billing)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-001-001-manage-a-fixed-price-contract.md`
+**Tests:** UAT-PROJECT-001, UT-PROJECT-001-001-001

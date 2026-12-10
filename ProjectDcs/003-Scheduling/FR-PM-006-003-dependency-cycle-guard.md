@@ -61,3 +61,8 @@ A caller must be able to tell "you typed nonsense" from "your plan has a loop".
 - **UT-PM-006-005-008** the cycle refusal reports the closed path back to its start.
 - **UT-PM-006-006-003** `detectCycle()` returns a genuine closed cycle path naming only the loop's own nodes.
 - **UT-PM-006-006-004** `detectCycle()` accepts an acyclic graph.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-006-001-schedule-a-project-with-cpm.md`
+**Tests:** UAT-PM-006, UT-PM-006

@@ -43,3 +43,8 @@ document link) can react.
    the blob to the FA native attachment storage under `company/<id>/`.
 2. `FileRepository::moveEntityIds()` re-points rows after a transfer.
 3. No new table for blob payloads; only metadata in `0_ksf_projectmanagement_files`.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-004-001-attach-project-documents.md`
+**Tests:** UAT-PROJECT-004, UT-PROJECT-004-001-001

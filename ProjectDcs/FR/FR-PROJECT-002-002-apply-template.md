@@ -55,3 +55,8 @@ $result = hook_invoke_first('project_stage_get_activities', [
 ### Dependencies
 
 - FR-PROJECT-002-001: Template management
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-002-001-create-and-apply-a-project-template.md`
+**Tests:** UAT-PROJECT-002

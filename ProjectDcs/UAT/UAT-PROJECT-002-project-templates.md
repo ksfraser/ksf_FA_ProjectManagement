@@ -1,5 +1,7 @@
 # UAT-PROJECT-002 - Project Templates UAT Plan
 
+@BABOK Related: UC-PROJECT-002-001, BR-PROJECT-002, FR-PROJECT-002-001, FR-PROJECT-002-002
+
 ## User Acceptance Testing
 
 **Module**: ProjectManagement

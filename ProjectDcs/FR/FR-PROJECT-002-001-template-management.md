@@ -42,3 +42,8 @@ $result = hook_invoke_all('project_template_list', [
 ### Dependencies
 
 - FR-PROJECT-002-002: Apply template to project
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-002-001-create-and-apply-a-project-template.md`
+**Tests:** UAT-PROJECT-002

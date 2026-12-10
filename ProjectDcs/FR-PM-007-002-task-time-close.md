@@ -30,3 +30,8 @@ the task's time portion is CLOSED, regardless of what Timesheets created.
   -> unchanged.
 - AZZ: DTO `task_id` unknown to this module -> no-op, no error.
 - BON: window correctly equals `closed_at - started_at` recorded hours.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-007-001-pm-closes-task-meeting.md`
+**Tests:** UAT-PM-007

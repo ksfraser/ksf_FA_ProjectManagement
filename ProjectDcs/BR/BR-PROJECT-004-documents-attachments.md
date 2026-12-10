@@ -47,3 +47,8 @@ download policies beyond SA area, OCR/thumbnails.
 
 - BR-PROJECT-001 (fixed-price — contract documents), BR-PROJECT-002 (templates —
   attach template document sets), BR-PROJECT-003 (milestone/dependency SOWs).
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-004-001-attach-project-documents.md`
+**Tests:** UAT-PROJECT-004, UT-PROJECT-004-001-001

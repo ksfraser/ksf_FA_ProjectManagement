@@ -185,3 +185,8 @@ $data = [
 - FR-PROJECT-001-001 (Contract Creation)
 - FR-PROJECT-001-003 (Progress Tracking)
 - FR-PROJECT-001-005 (Contract Billing)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-001-001-manage-a-fixed-price-contract.md`
+**Tests:** UAT-PROJECT-001

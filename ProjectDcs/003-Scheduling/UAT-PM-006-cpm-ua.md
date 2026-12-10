@@ -1,5 +1,7 @@
 # UAT-PM-006 — User Acceptance — CPM schedule UI (module preview)
 
+@BABOK Related: UC-PM-006-001, BR-PM-006, FR-PM-006-001, FR-PM-006-002, FR-PM-006-003
+
 | | |
 |---|---|
 | ID | UAT-PM-006 |

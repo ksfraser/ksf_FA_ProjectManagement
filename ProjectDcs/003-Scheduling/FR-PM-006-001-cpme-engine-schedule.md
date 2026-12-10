@@ -84,3 +84,8 @@ Per `ID-SCHEME-DECISION.md` §4 these cite the canonical UT ids.
 - **UT-PM-006-003-006** missing predecessor/successor references skipped, not an error.
 - **UT-PM-006-006-001** the cycle report names only the nodes actually on a loop.
 - **UT-PM-006-006-002** a calendar-date anchor is a schedule offset, not days-since-epoch.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-006-001-schedule-a-project-with-cpm.md`
+**Tests:** UAT-PM-006, UT-PM-006

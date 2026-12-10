@@ -153,3 +153,8 @@ See BR-PM-010 ARI-1 … ARI-11. Specifically, PM-specific:
 - Reference implementations: `ksf_FA_HRM/src/App/HrmFrontController.php` (77 lines),
   `ksf_FA_CRM/src/FrontAccounting/CRM/App/CrmFrontController.php` (156 lines)
 - Shared package: `ksf_FA_Common/src/App/AbstractFrontController.php` (623 lines)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-009-001-consolidate-pm-front-controller.md`
+**Tests:** UAT-PM-009

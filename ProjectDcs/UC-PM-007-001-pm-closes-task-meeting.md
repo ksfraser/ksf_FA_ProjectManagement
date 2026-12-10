@@ -31,3 +31,10 @@ Module: ksf_FA_ProjectManagement (responder + task-close subscriber).
 ## Acceptance
 - ARI: exactly the 3 assignees auto-timed; contractors untimed on T but
   expense-eligible; task T shows closed window.
+
+## Relationships
+
+**Parent:** `ksf_FA_ProjectManagement/ProjectDcs/BR-007_cross-module-event-close-hook.md`
+**Children:** _none_
+**Requirements covered:** BR-007, FR-PM-007-001, FR-PM-007-002
+**Tests:** UAT-PM-007

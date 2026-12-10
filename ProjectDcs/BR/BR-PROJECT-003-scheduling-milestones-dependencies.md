@@ -53,3 +53,8 @@ not just an out-of-the-box task list:
 - BR-PROJECT-001 (fixed price contracts — milestone billing tie-in)
 - BR-PROJECT-005 (calendar + Gantt feed — consumes computed schedule)
 - BR-PROJECT-002 (templates — milestones/dependency skeleton reused)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-003-001-plan-a-schedule-with-milestones.md`
+**Tests:** UAT-PROJECT-003, UT-PROJECT-003-001-001

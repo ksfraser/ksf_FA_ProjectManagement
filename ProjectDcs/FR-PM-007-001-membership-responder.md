@@ -36,3 +36,8 @@ assignment tables itself.
 - AZZ: DTO with no project_id/task_id -> no response (no-op for this module).
 - BON: identity bridge miss (email not in `users`) -> not classified member.
 - CAN: responder DB error -> caller continues with other responders.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-007-001-pm-closes-task-meeting.md`
+**Tests:** UAT-PM-007

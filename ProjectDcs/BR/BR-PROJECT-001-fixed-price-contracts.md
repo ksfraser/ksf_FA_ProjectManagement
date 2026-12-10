@@ -57,3 +57,8 @@ contracts with milestone billing. FA's current PO/invoice system doesn't support
 - FR-PROJECT-001-004: Change orders
 - FR-PROJECT-001-005: Contract billing
 - FR-PROJECT-001-006: Cost tracking
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-001-001-manage-a-fixed-price-contract.md`
+**Tests:** UAT-PROJECT-001, UT-PROJECT-001-001-001

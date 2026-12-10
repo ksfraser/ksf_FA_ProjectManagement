@@ -51,3 +51,8 @@ directly from cache using value comparison for the selected state.
 - BR-006 (Cross-Module DDL Caching)
 - FR-006-002 (option cache key design)
 - FR-006-004 (cache invalidation)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-008-001-cache-shared-ddl-reference-data.md`
+**Tests:** UAT-PM-008

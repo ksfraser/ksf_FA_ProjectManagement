@@ -52,3 +52,8 @@ SQL updates, FA installation hooks).
 
 - BR-006 (Cross-Module DDL Caching)
 - FR-006-001 (three-layer cache architecture)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-008-001-cache-shared-ddl-reference-data.md`
+**Tests:** UAT-PM-008

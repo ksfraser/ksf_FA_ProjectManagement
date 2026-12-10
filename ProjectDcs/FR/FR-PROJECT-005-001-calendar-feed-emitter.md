@@ -73,3 +73,8 @@ re-emit replaces, never duplicates.
    `entity_type=fa_pm_task`.
 2. Deleting a project emits a calendar delete for that project type only.
 3. With no calendar module present, save still succeeds (null hook result).
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-005-001-publish-dates-to-calendar-and-gantt.md`
+**Tests:** UAT-PROJECT-005

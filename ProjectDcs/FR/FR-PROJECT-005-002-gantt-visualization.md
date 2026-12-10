@@ -51,3 +51,8 @@ Deliverables: `src/.../Service/GanttTimelineService.php`,
 2. A milestone (is_milestone=1) renders as a diamond, not a bar.
 3. Tasks with NULL dates render "unscheduled", never fatal.
 4. Rows with files show the paperclip count badge.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-005-001-publish-dates-to-calendar-and-gantt.md`
+**Tests:** UAT-PROJECT-005

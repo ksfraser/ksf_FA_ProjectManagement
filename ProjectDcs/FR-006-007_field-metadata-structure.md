@@ -202,3 +202,8 @@ admin page following the consistent pattern.
 3. FK DDL configs match the hooks defined in `hooks.php`
 4. The metadata is documented in each entity's PHPDoc
 5. A future generic CRUD UI can consume this metadata without changes
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-008-001-cache-shared-ddl-reference-data.md`
+**Tests:** UAT-PM-008

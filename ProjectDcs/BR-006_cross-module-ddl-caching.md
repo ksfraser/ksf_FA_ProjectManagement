@@ -74,3 +74,8 @@ explicitly out of scope.
 - FR-006-004 (cache invalidation)
 - FR-006-005 (hook contract — 3 hooks)
 - FR-006-006 (blank option & mandatory validation)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-008-001-cache-shared-ddl-reference-data.md`
+**Tests:** UAT-PM-008

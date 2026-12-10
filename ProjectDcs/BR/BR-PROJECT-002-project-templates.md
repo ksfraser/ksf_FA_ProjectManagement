@@ -218,3 +218,8 @@ hook_invoke_all('project_stage_access_check', [
 - ksf_FA_TravelExpense (expense → activity mapping)
 - ksf_FA_RBAC (activity permissions)
 - ksf_FA_Teams (org chart for approvals)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-002-001-create-and-apply-a-project-template.md`
+**Tests:** UAT-PROJECT-002

@@ -50,3 +50,8 @@ The task list colours critical rows; the Reports tab shows critical-path count.
 
 - BR-PROJECT-001 §milestone billing; BR-PROJECT-002 (templates default milestone
   skeletons).
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-003-001-plan-a-schedule-with-milestones.md`
+**Tests:** UAT-PROJECT-003, UT-PROJECT-003-001-001

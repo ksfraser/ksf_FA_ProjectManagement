@@ -87,3 +87,8 @@ function getDepartmentDDL(&$data, $opts = null)
 - BR-006 (Cross-Module DDL Caching)
 - FR-006-001 (three-layer cache architecture)
 - FR-006-003 (serialized cache portability — utility methods)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-008-001-cache-shared-ddl-reference-data.md`
+**Tests:** UAT-PM-008

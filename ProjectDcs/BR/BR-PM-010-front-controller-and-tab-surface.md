@@ -87,7 +87,7 @@ area the contributor declared. That is the fail-open direction.
 ## Tab structure — grounded in what already exists
 
 PM's six shipped tabs map to the ✅ rows of
-`ARCH-PROJECT-capabilities-inventory.md`:
+`ARCH/ARCH-PROJECT-capabilities-inventory.md`:
 
 | Tab key | Label | Controller | Inventory row |
 |---|---|---|---|
@@ -209,3 +209,8 @@ tested or deployed.**
 - ARCH-PM-010-001 — tab surface alignment against the capability inventory
 - Blocked on: publishing / depending on `ksfraser/ksf-fa-common` ≥ v1.0.14 in
   PM's `composer.json`.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-009-001-consolidate-pm-front-controller.md`
+**Tests:** UAT-PM-009

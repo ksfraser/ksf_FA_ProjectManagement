@@ -1,5 +1,7 @@
 # UT-PM-006 — Unit Test Specification — standalone CPM package
 
+@BABOK Related: UC-PM-006-001, BR-PM-006, FR-PM-006-001, FR-PM-006-002, FR-PM-006-003
+
 | | |
 |---|---|
 | ID | UT-PM-006 |

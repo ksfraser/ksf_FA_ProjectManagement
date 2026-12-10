@@ -51,3 +51,8 @@ The PM module must expose project schedule data to two consumers:
 - BR-PROJECT-003 (scheduling/CPM — the feed + gantt consume its output)
 - BR-PROJECT-004 (documents — milestone SOW/certificate links may be shown on
   the timeline)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PROJECT-005-001-publish-dates-to-calendar-and-gantt.md`
+**Tests:** UAT-PROJECT-005

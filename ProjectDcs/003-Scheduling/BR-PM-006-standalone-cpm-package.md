@@ -81,3 +81,8 @@ PHP 7.3-compatible code, so that:
 
 ---
 *Tags: BR, CPM, scheduling, package, reusable, ksf-common-pm*
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-006-001-schedule-a-project-with-cpm.md`
+**Tests:** UAT-PM-006, UT-PM-006

@@ -1,5 +1,7 @@
 # UT-PROJECT-004-001-001 — PmFileService + FaAttachmentFacade
 
+@BABOK Related: UC-PROJECT-004-001, BR-PROJECT-004, FR-PROJECT-004-001
+
 **Under test:** `PmFileService`, `FileRepository`, `FaAttachmentFacade`
 **BABOK:** Requirements Analysis → Validate
 **Traceability:** FR-PROJECT-004-001-*; ARCH-PROJECT-004
