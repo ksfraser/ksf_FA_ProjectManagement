@@ -37,6 +37,7 @@ $ksfPmRegisterPsr4 = static function (): void {
     $moduleDir = __DIR__;
     $prefixes = [
         'ksfraser\\FrontAccounting\\ProjectManagement\\' => $moduleDir . '/src/Ksfraser/FrontAccounting/ProjectManagement',
+        'Ksfraser\\ProjectManagement\\'                 => $moduleDir . '/../ksf_ProjectManagement/src',
     ];
 
     $ksfFaCommon = $moduleDir . '/vendor/ksfraser/ksf-fa-common/src';
