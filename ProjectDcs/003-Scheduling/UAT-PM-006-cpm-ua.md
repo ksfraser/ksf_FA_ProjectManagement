@@ -25,3 +25,7 @@
 ## UAT-006-004 — data isolation
 - Confirm no FA `db_*` calls, no hooks fired from CpmEngine itself; transport
   and hooks only via SchedulingService/Repository at the FA boundary.
+
+## Relationships
+
+**Parent:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-006-001-schedule-a-project-with-cpm.md`

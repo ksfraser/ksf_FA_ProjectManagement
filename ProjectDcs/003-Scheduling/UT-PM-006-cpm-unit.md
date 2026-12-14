@@ -103,3 +103,6 @@ that would close a cycle, and only then writes.
 - **UT-PM-006-006-003** `detectCycle()` returns a genuine closed cycle path
   naming only the loop's own nodes.
 - **UT-PM-006-006-004** `detectCycle()` returns `[]` for an acyclic graph.
+## Relationships
+
+**Parent:** `ksf_FA_ProjectManagement/ProjectDcs/UC-PM-006-001-schedule-a-project-with-cpm.md`
