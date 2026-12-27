@@ -122,9 +122,16 @@ class hooks_ksf_FA_ProjectManagement extends hooks {
         chdir($module_dir);
         $output = array();
         $return_code = 0;
-        exec('composer install --no-interaction --prefer-dist 2>&1', $output, $return_code);
+        exec('composer install --no-dev --no-interaction --prefer-dist 2>&1', $output, $return_code);
         if ($return_code !== 0) {
-            error_log('KSF Module: composer install failed: ' . implode("\n", $output));
+            if (function_exists('hook_invoke_all')) {
+                hook_invoke_all('ksf_log', [
+                    'module' => $this->module_name,
+                    'level' => 'error',
+                    'message' => 'composer install failed',
+                    'context' => ['output' => implode("\n", $output)],
+                ]);
+            }
         }
     }
 
@@ -319,7 +326,13 @@ class hooks_ksf_FA_ProjectManagement extends hooks {
             $responder = new \ksfraser\FrontAccounting\ProjectManagement\Service\EventMembershipResponder();
             $members = $responder->respondMembership($data['dto']);
         } catch (\Throwable $e) {
-            error_log('[ksf_FA_ProjectManagement] ksf_event_classify_attendees responder failed: ' . $e->getMessage());
+            if (function_exists('hook_invoke_all')) {
+                hook_invoke_all('ksf_log', [
+                    'module' => $this->module_name,
+                    'level' => 'error',
+                    'message' => '[ksf_FA_ProjectManagement] ksf_event_classify_attendees responder failed: ' . $e->getMessage(),
+                ]);
+            }
             return;
         }
 
@@ -370,7 +383,13 @@ class hooks_ksf_FA_ProjectManagement extends hooks {
             $service = new \ksfraser\FrontAccounting\ProjectManagement\Service\EventCloseTaskService();
             $service->onEventClosed($data);
         } catch (\Throwable $e) {
-            error_log('[ksf_FA_ProjectManagement] ksf_event_closed subscriber failed: ' . $e->getMessage());
+            if (function_exists('hook_invoke_all')) {
+                hook_invoke_all('ksf_log', [
+                    'module' => $this->module_name,
+                    'level' => 'error',
+                    'message' => '[ksf_FA_ProjectManagement] ksf_event_closed subscriber failed: ' . $e->getMessage(),
+                ]);
+            }
         }
     }
 }
