@@ -125,12 +125,13 @@ class hooks_ksf_FA_ProjectManagement extends hooks {
         exec('composer install --no-dev --no-interaction --prefer-dist 2>&1', $output, $return_code);
         if ($return_code !== 0) {
             if (function_exists('hook_invoke_all')) {
-                hook_invoke_all('ksf_log', [
+                $payload = [
                     'module' => $this->module_name,
                     'level' => 'error',
                     'message' => 'composer install failed',
                     'context' => ['output' => implode("\n", $output)],
-                ]);
+                ];
+                hook_invoke_all('ksf_log', $payload);
             }
         }
     }
@@ -327,11 +328,12 @@ class hooks_ksf_FA_ProjectManagement extends hooks {
             $members = $responder->respondMembership($data['dto']);
         } catch (\Throwable $e) {
             if (function_exists('hook_invoke_all')) {
-                hook_invoke_all('ksf_log', [
+                $payload = [
                     'module' => $this->module_name,
                     'level' => 'error',
                     'message' => '[ksf_FA_ProjectManagement] ksf_event_classify_attendees responder failed: ' . $e->getMessage(),
-                ]);
+                ];
+                hook_invoke_all('ksf_log', $payload);
             }
             return;
         }
@@ -384,11 +386,12 @@ class hooks_ksf_FA_ProjectManagement extends hooks {
             $service->onEventClosed($data);
         } catch (\Throwable $e) {
             if (function_exists('hook_invoke_all')) {
-                hook_invoke_all('ksf_log', [
+                $payload = [
                     'module' => $this->module_name,
                     'level' => 'error',
                     'message' => '[ksf_FA_ProjectManagement] ksf_event_closed subscriber failed: ' . $e->getMessage(),
-                ]);
+                ];
+                hook_invoke_all('ksf_log', $payload);
             }
         }
     }
