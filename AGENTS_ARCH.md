@@ -214,6 +214,7 @@ Each table gets a `{table}_db.inc` gateway exposing `write_{table}()` /
   `~/ksf_Infrastructure/fa_modules/<Module>` is a **deployment bind copy only** —
   never create/edit/commit code there.
 - Flow: develop → test → `php -l` → commit/branch → push → merge → deploy.
+- **Commit/push often** (after each coherent working increment). If shared docs (`AGENTS.md` / `AGENTS_ARCH.md`, hardlinked across repos) have changed, commit/push those doc changes first, then commit/push the code changes you are working on.
 - Deploy at the bind point: `git stash -u && git pull origin <branch> && git stash pop`,
   then re-run architecture-doc hardlinks (`ln -f`) if they were clobbered.
 - Container deploy: run `composer install --no-dev` (a `require-dev` that pulls
